@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>bicky_nani_021 | GAGLES</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#home">◈ GAGLES <span>bicky_nani_021</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a><a href="#about">About</a>
+      <a href="https://www.instagram.com/bicky_nani_021/" target="_blank" rel="noreferrer">Instagram</a>
+      <button class="nav-button" id="loginBtn">Login</button>
+      <button class="nav-button" id="logoutBtn">Logout</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">bicky_nani_021 presents</p>
+        <h1>GAGLES</h1>
+        <h2>See the World in Style</h2>
+        <p class="intro">Make every look unforgettable with our premium black and gold sunglasses. A bold finish, a timeless design, and everyday style in one frame.</p>
+        <div class="features">
+          <span>✦ Premium look</span><span>✧ Lightweight style</span><span>◈ Everyday comfort</span>
+        </div>
+        <p class="price">₹2,500</p>
+        <button class="gold-button" id="bookNow">Book Now <span>→</span></button>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/glasses-hero.png" alt="Premium black and gold sunglasses">
+        <div class="image-caption">BLACK × GOLD <span>LIMITED SIGNATURE STYLE</span></div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <p class="eyebrow">Our style. Your statement.</p>
+      <h2>Designed to stand out.</h2>
+      <p>GAGLES by bicky_nani_021 brings together a sleek black finish and refined gold detailing. The signature design is made for people who like their everyday accessories to feel distinctive.</p>
+      <div class="about-points"><span>BLACK FRAME</span><span>GOLD DETAILS</span><span>₹2,500 ONLY</span></div>
+    </section>
+
+    <section class="booking section" id="booking">
+      <p class="eyebrow">Reserve your pair</p>
+      <h2>Book your GAGLES</h2>
+      <p class="booking-note">Product price: <strong>₹2,500</strong>. Submit your details and your booking will be saved by the backend.</p>
+      <form id="bookingForm">
+        <div class="form-grid">
+          <label>Full name<input name="customerName" required maxlength="100" placeholder="Enter your name"></label>
+          <label>Phone number<input name="phone" required pattern="[0-9+() -]{7,20}" placeholder="Enter phone number"></label>
+          <label class="full">Email (optional)<input name="email" type="email" maxlength="150" placeholder="you@example.com"></label>
+        </div>
+        <button class="gold-button" type="submit">Confirm Booking →</button>
+        <p id="formMessage" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div><span class="footer-label">Contact</span><a href="tel:+919876543210">+91 7793960491</a></div>
+    <div><span class="footer-label">Email</span><a href="mailto:bicky_nani_021@gmail.com">pranithkomula491@gmail.com</a></div>
+    <div><span class="footer-label">Instagram</span><a href="https://www.instagram.com/bicky_nani_021/" target="_blank" rel="noreferrer">@bicky_nani_021</a></div>
+    <div><span class="footer-label">Address</span><span>India</span></div>
+    <p class="copyright">© 2026 bicky_nani_021 · GAGLES</p>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
